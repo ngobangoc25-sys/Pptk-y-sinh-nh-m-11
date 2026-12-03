@@ -1,1 +1,12 @@
 
+# Python dependencies
+#
+# Add project-specific packages here.
+#
+# Examples:
+# numpy
+# pandas
+# matplotlib
+# scipy
+# opencv-python
+# jupyter

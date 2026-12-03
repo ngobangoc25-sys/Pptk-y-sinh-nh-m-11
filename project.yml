@@ -1,1 +1,38 @@
 
+project:
+  name: "Pptk-y-sinh-nh-m-11"
+  version: "0.1.0"
+  description: >
+    A collection of biomedical engineering,
+    electronics, hardware, firmware, and software projects.
+
+  license: "MIT"
+  status: "Active"
+
+domains:
+  - Biomedical Engineering
+  - Electronics
+  - Embedded Systems
+  - Hardware Design
+  - Firmware Development
+  - PCB Design
+  - Mechanical Design
+  - Python Programming
+  - Scientific Research
+
+directories:
+  source: "src/"
+  data: "data/"
+  documentation: "docs/"
+  reports: "reports/"
+  notebooks: "notebooks/"
+  scripts: "scripts/"
+  tests: "tests/"
+
+development:
+  languages:
+    - Python
+    - C
+    - C++
+  version_control: "Git"
+  hosting: "GitHub"
